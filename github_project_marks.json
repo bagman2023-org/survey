@@ -1,12 +1,22 @@
 {
     "version": 1,
-    "last_updated": "2026-12-25 16:33:41",
-    "total_records": 4,
-    "total_projects": 3,
+    "last_updated": "2026-12-28 17:20:34",
+    "total_records": 6,
+    "total_projects": 5,
     "项目情报提交": {
-        "total_records": 3,
-        "total_projects": 3,
+        "total_records": 4,
+        "total_projects": 4,
         "projects": {
+            "富政工出【2023】43号杭州豪腾科技有限公司投建铜基新能源材料制造基地及配套气化供热项目【企业家具】": {
+                "clean_project_name": "富政工出【2023】43号杭州豪腾科技有限公司投建铜基新能源材料制造基地及配套气化供热项目",
+                "project_type_suffix": "【企业家具】",
+                "status": "已有情报",
+                "user_count": 1,
+                "latest_type": "【项目基础信息】提供项目内部人员结构、采购负责人及公司近期动态",
+                "last_submit_time": "2026-12-27 22:47:01",
+                "labels": ["1-情报提交", "2-等待审核处理"],
+                "issue_numbers": [604]
+            },
             "拱政工出【2024】3号地块工业用房（暂定名：凤栖谷生命科学孵化器二期）【企业家具】": {
                 "clean_project_name": "拱政工出【2024】3号地块工业用房（暂定名：凤栖谷生命科学孵化器二期）",
                 "project_type_suffix": "【企业家具】",
@@ -40,9 +50,19 @@
         }
     },
     "方案设计提交": {
-        "total_records": 1,
-        "total_projects": 1,
+        "total_records": 2,
+        "total_projects": 2,
         "projects": {
+            "杭政工出【2023】10号云中生物医药制造基地项目【企业家具】": {
+                "clean_project_name": "杭政工出【2023】10号云中生物医药制造基地项目",
+                "project_type_suffix": "【企业家具】",
+                "status": "已有方案",
+                "user_count": 1,
+                "latest_type": "【基础选型配置】需要根据图纸，产品选型、配置核对以及项目估算",
+                "last_submit_time": "2026-12-27 22:47:49",
+                "labels": ["2-等待审核处理", "1-方案提交"],
+                "issue_numbers": [605]
+            },
             "萧政工出(2023)71号地块新媒体内容创新创作中心项目【企业家具】": {
                 "clean_project_name": "萧政工出(2023)71号地块新媒体内容创新创作中心项目",
                 "project_type_suffix": "【企业家具】",
